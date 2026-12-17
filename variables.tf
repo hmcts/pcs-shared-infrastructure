@@ -57,3 +57,8 @@ variable "private_dns_subscription_id" {
   default     = "1baf5470-1c3e-40d3-a6f7-74bfbce4b348"
   description = "Subscription holding the core-infra private DNS zones."
 }
+
+variable "document_intelligence_sku" {
+  default     = "S0"
+  description = "SKU of the Document Intelligence account. F0 is limited to 500 pages a month and two pages per document."
+}

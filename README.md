@@ -4,6 +4,7 @@ Contains the product infrastructure components per Environment for Possession Cl
 
 - Resource Group
 - Azure Key Vault
+- Azure Document Intelligence account (private endpoint, Entra ID authentication only)
 -
 ## Tooling
 
