@@ -62,3 +62,12 @@ variable "document_intelligence_sku" {
   default     = "S0"
   description = "SKU of the Document Intelligence account. F0 is limited to 500 pages a month and two pages per document."
 }
+
+variable "aks_subscription_id" {
+  description = "Subscription holding the CFT AKS network. Injected by the CNP pipeline."
+}
+
+variable "preview_subscription_id" {
+  default     = "8b6ea922-0862-443e-af15-6056e1c9b9a4"
+  description = "Subscription holding the preview AKS network, used in aat only."
+}
